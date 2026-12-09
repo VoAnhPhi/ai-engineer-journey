@@ -1,0 +1,193 @@
+[
+	{
+		"id": 1001,
+		"customer": "Nguyễn Văn An",
+		"product": "Bàn phím cơ",
+		"category": "electronics",
+		"quantity": 1,
+		"unit_price": 1250000,
+		"status": "delivered",
+		"created_at": "2026-11-02"
+	},
+	{
+		"id": 1002,
+		"customer": "Trần Thị Bình",
+		"product": "Sách Python cơ bản",
+		"category": "books",
+		"quantity": 2,
+		"unit_price": 185000,
+		"status": "delivered",
+		"created_at": "2026-11-03"
+	},
+	{
+		"id": 1003,
+		"customer": "Lê Hoàng Cường",
+		"product": "Tai nghe Bluetooth",
+		"category": "electronics",
+		"quantity": 1,
+		"unit_price": 890000,
+		"status": "cancelled",
+		"created_at": "2026-11-05"
+	},
+	{
+		"id": 1004,
+		"customer": "Nguyễn Văn An",
+		"product": "Chuột không dây",
+		"category": "electronics",
+		"quantity": 2,
+		"unit_price": 320000,
+		"status": "delivered",
+		"created_at": "2026-11-07"
+	},
+	{
+		"id": 1005,
+		"customer": "Phạm Minh Đức",
+		"product": "Áo thun",
+		"category": "fashion",
+		"quantity": 3,
+		"unit_price": 150000,
+		"status": "shipping",
+		"created_at": "2026-11-08"
+	},
+	{
+		"id": 1006,
+		"customer": "Võ Thị Em",
+		"product": "Sách AI Engineering",
+		"category": "books",
+		"quantity": 1,
+		"unit_price": 420000,
+		"status": "delivered",
+		"created_at": "2026-11-10"
+	},
+	{
+		"id": 1007,
+		"customer": "Trần Thị Bình",
+		"product": "Giày chạy bộ",
+		"category": "fashion",
+		"quantity": 1,
+		"unit_price": 1650000,
+		"status": "delivered",
+		"created_at": "2026-11-12"
+	},
+	{
+		"id": 1008,
+		"customer": "Đặng Quốc Phong",
+		"product": "Màn hình 27 inch",
+		"category": "electronics",
+		"quantity": 1,
+		"unit_price": 4990000,
+		"status": "shipping",
+		"created_at": "2026-11-14"
+	},
+	{
+		"id": 1009,
+		"customer": "Lê Hoàng Cường",
+		"product": "Sách Clean Code",
+		"category": "books",
+		"quantity": 1,
+		"unit_price": 350000,
+		"status": "delivered",
+		"created_at": "2026-11-15"
+	},
+	{
+		"id": 1010,
+		"customer": "Bùi Thu Giang",
+		"product": "Balo laptop",
+		"category": "fashion",
+		"quantity": 1,
+		"unit_price": "abc",
+		"status": "delivered",
+		"created_at": "2026-11-16"
+	},
+	{
+		"id": 1011,
+		"customer": "Nguyễn Văn An",
+		"product": "Webcam Full HD",
+		"category": "electronics",
+		"quantity": 1,
+		"unit_price": 760000,
+		"status": "pending",
+		"created_at": "2026-11-18"
+	},
+	{
+		"id": 1012,
+		"customer": "Phạm Minh Đức",
+		"product": "Quần jean",
+		"category": "fashion",
+		"quantity": 2,
+		"unit_price": 450000,
+		"status": "delivered",
+		"created_at": "2026-11-20"
+	},
+	{
+		"id": 1013,
+		"customer": "Võ Thị Em",
+		"product": "Đèn bàn LED",
+		"category": "home",
+		"quantity": 1,
+		"unit_price": 290000,
+		"status": "delivered",
+		"created_at": "2026-11-21"
+	},
+	{ "id": 1014, "customer": "Hồ Ngọc Hà", "product": "Bình giữ nhiệt", "category": "home", "status": "delivered", "created_at": "2026-11-22" },
+	{
+		"id": 1015,
+		"customer": "Đặng Quốc Phong",
+		"product": "Ghế công thái học",
+		"category": "home",
+		"quantity": 1,
+		"unit_price": 3200000,
+		"status": "delivered",
+		"created_at": "2026-11-24"
+	},
+	{
+		"id": 1016,
+		"customer": "Bùi Thu Giang",
+		"product": "Sách Thiết kế hệ thống",
+		"category": "books",
+		"quantity": 1,
+		"unit_price": 510000,
+		"status": "cancelled",
+		"created_at": "2026-11-25"
+	},
+	{
+		"id": 1017,
+		"customer": "Trần Thị Bình",
+		"product": "Ốp lưng điện thoại",
+		"category": "electronics",
+		"quantity": 3,
+		"unit_price": 95000,
+		"status": "delivered",
+		"created_at": "2026-11-27"
+	},
+	{
+		"id": 1018,
+		"customer": "Hồ Ngọc Hà",
+		"product": "Nồi chiên không dầu",
+		"category": "home",
+		"quantity": 1,
+		"unit_price": 1890000,
+		"status": "shipping",
+		"created_at": "2026-11-28"
+	},
+	{
+		"id": 1019,
+		"customer": "Lê Hoàng Cường",
+		"product": "Áo khoác gió",
+		"category": "fashion",
+		"quantity": -1,
+		"unit_price": 380000,
+		"status": "delivered",
+		"created_at": "2026-11-29"
+	},
+	{
+		"id": 1020,
+		"customer": "Nguyễn Văn An",
+		"product": "Hub USB-C",
+		"category": "electronics",
+		"quantity": 1,
+		"unit_price": 540000,
+		"status": "delivered",
+		"created_at": "2026-11-30"
+	}
+]
