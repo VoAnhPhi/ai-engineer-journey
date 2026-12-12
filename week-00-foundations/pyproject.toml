@@ -7,7 +7,10 @@ authors = [
     { name = "VoAnhPhi", email = "vophi120705@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "httpx>=0.29.0",
+    "python-dotenv>=1.2.4",
+]
 
 [project.scripts]
 week-00-foundations = "week_00_foundations:main"
