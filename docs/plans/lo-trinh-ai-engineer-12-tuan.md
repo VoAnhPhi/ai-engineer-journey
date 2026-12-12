@@ -57,11 +57,16 @@ Tuần này dựng đủ công cụ để 11 tuần sau chỉ tập trung vào A
 - [ ] Ngày 2: Ôn Python: type hints, `dataclass`, list/dict comprehension, xử lý exception. Viết script đọc file JSON và in thống kê.
 - [ ] Ngày 3: Gọi HTTP API bằng `httpx`, đọc biến môi trường từ file `.env`. Viết script gọi một API công khai bất kỳ.
 - [ ] Ngày 4: `async`/`await`: gọi 10 request song song, so sánh thời gian với gọi tuần tự.
+- [ ] Ngày 4b (thêm ngày 12/12/2026): Python cơ bản, buổi 1 - kiểu dữ liệu và cấu trúc dữ liệu. `str`, `int`, `float`, `bool`, `None`, `list`, `dict`, f-string. Đọc JSON thành `dict`/`list` rồi lấy dữ liệu lồng nhau. Bài tập: gọi `GET /product` của mockapi, tính tổng giá và tìm sản phẩm hết hàng (`quantity` bằng 0).
+- [ ] Ngày 4c: Python cơ bản, buổi 2 - hàm và module. `def`, tham số và giá trị trả về, `import`, `if __name__ == "__main__"`, type hints, vòng lặp, comprehension, `sorted` với `lambda`. Bài tập: tách các script `practice/01` đến `04` thành các hàm `get_products`, `create_product`, `update_product`, `delete_product` trong một file.
+- [ ] Ngày 4d: Python cơ bản, buổi 3 - lỗi và class. `try/except`, `raise`, `class`, `dataclass`, `async def`/`await` nhìn lại bằng ngôn ngữ đã học. Bài tập: viết `class ProductClient` bọc 4 hàm trên, tự bắt lỗi `404`. Tự gõ lại `practice/05_async_coffee.py` không nhìn bản mẫu.
 - [ ] Ngày 5: FastAPI + Pydantic: CRUD ghi chú, lưu SQLite, xem Swagger UI ở `/docs`.
 - [ ] Ngày 6: Viết 3-5 test bằng `pytest` cho API, thêm `ruff` để lint.
 - [ ] Ngày 7: Ôn tập, viết README.
 
 **Xong khi:** API chạy được, có test pass, code đã lên GitHub.
+
+**Điều chỉnh ngày 12/12/2026:** thêm 3 buổi Python cơ bản (Ngày 4b, 4c, 4d, mỗi buổi 1,5-2 giờ) trước Ngày 5, vì phần lớn lỗi và chỗ khó hiểu ở Ngày 2-3 đến từ nền Python còn mỏng. Từ Ngày 5 trở đi, mọi mốc của Tuần 0 lùi 3 ngày. Ngày 7 (ôn tập) có thể gộp vào buổi cuối nếu muốn bù thời gian. Các Tuần 1-12 giữ nguyên nội dung, chỉ dời lịch tương ứng.
 
 **Node roadmap.sh liên quan:** phần giới thiệu về vai trò AI Engineer, AI vs AGI.
 
