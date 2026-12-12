@@ -3,11 +3,12 @@ from __future__ import annotations
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from datetime import date
-import io
 import json
 from pathlib import Path
 import sys
 from typing import Any
+
+from week_00_foundations.console import use_utf8_output
 
 
 @dataclass
@@ -166,16 +167,8 @@ def print_report(orders: list[Order], errors: list[str]) -> None:
         print(f"  - {status}: {count}")
 
 
-def _use_utf8_output() -> None:
-    # Khi output bị chuyển hướng (> file, pipe, CI), Python trên Windows ghi
-    # bằng bảng mã cp1252, không có chữ tiếng Việt -> UnicodeEncodeError.
-    for stream in (sys.stdout, sys.stderr):
-        if isinstance(stream, io.TextIOWrapper):
-            stream.reconfigure(encoding="utf-8")
-
-
 def main() -> None:
-    _use_utf8_output()
+    use_utf8_output()
 
     if len(sys.argv) < 2:
         print("Lỗi: Thiếu đường dẫn file dữ liệu JSON.", file=sys.stderr)
